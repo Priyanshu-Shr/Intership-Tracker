@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Internship Application Tracker</h1>
+    <form id="form">
+      <input id="company" placeholder="Company" required>
+      <input id="role" placeholder="Role" required>
+      <input id="date" type="date" required>
+      <button>Add</button>
+    </form>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search company or role">
+      <select id="filter"><option value="">All statuses</option></select>
+    </div>
+    <p id="stats"></p>
+    <ul id="list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
